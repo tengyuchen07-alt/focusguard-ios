@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "description": "__MSG_extensionDescription__",
+  "version": "0.1.0",
+  "default_locale": "en",
+  "icons": {
+    "48": "images/icon.svg",
+    "96": "images/icon.svg",
+    "512": "images/icon.svg"
+  },
+  "action": {
+    "default_title": "Longform Guard",
+    "default_popup": "pages/popup.html",
+    "default_icon": {
+      "48": "images/icon.svg",
+      "96": "images/icon.svg"
+    }
+  },
+  "options_ui": {
+    "page": "pages/options.html",
+    "open_in_tab": true
+  },
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://youtube.com/*",
+        "https://*.youtube.com/*",
+        "https://youtu.be/*"
+      ],
+      "js": [
+        "src/shared/namespace.js",
+        "src/core/short-policy.js",
+        "src/core/state-store.js",
+        "src/adapters/browser-adapter.js",
+        "src/ui/messages.js",
+        "src/content/page-protection.js",
+        "src/content/content-entry.js"
+      ],
+      "css": [
+        "styles/content.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "pages/intercept.html",
+        "styles/ui.css",
+        "images/icon.svg",
+        "src/shared/namespace.js",
+        "src/ui/messages.js",
+        "src/ui/intercept-view.js",
+        "src/ui/intercept.js"
+      ],
+      "matches": [
+        "https://youtube.com/*",
+        "https://*.youtube.com/*",
+        "https://youtu.be/*"
+      ]
+    }
+  ]
+}

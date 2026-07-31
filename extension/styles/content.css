@@ -1,0 +1,46 @@
+html[data-longform-guard-pending="true"] body {
+  visibility: hidden !important;
+}
+
+html[data-longform-guard-active="true"] ytd-reel-shelf-renderer,
+html[data-longform-guard-active="true"] ytm-reel-shelf-renderer,
+html[data-longform-guard-active="true"] ytd-rich-shelf-renderer[is-shorts],
+html[data-longform-guard-active="true"] ytd-reel-item-renderer,
+html[data-longform-guard-active="true"] ytm-reel-item-renderer,
+html[data-longform-guard-active="true"] ytm-shorts-lockup-view-model,
+html[data-longform-guard-active="true"] ytm-shorts-lockup-view-model-v2,
+html[data-longform-guard-active="true"] ytd-reel-video-renderer,
+html[data-longform-guard-active="true"] ytm-reel-video-renderer,
+html[data-longform-guard-active="true"] ytd-shorts,
+html[data-longform-guard-active="true"] ytm-shorts,
+html[data-longform-guard-active="true"] ytd-watch-flexy[is-shorts],
+html[data-longform-guard-active="true"] ytd-watch-flexy[shorts],
+html[data-longform-guard-active="true"] [shorts-player],
+html[data-longform-guard-active="true"] [data-longform-guard-short="true"],
+html[data-longform-guard-active="true"] ytd-video-renderer:has(a[href*="/shorts/"]),
+html[data-longform-guard-active="true"] ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+html[data-longform-guard-active="true"] ytd-rich-item-renderer:has(a[href*="/shorts/"]),
+html[data-longform-guard-active="true"] ytm-video-with-context-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+#longform-guard-warning {
+  position: sticky;
+  z-index: 2147483647;
+  top: 0;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.65rem 1rem;
+  color: #422006;
+  background: #fef3c7;
+  border-block-end: 1px solid #f59e0b;
+  font: 600 14px/1.4 -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  #longform-guard-warning {
+    color: #fef3c7;
+    background: #422006;
+    border-block-end-color: #d97706;
+  }
+}
