@@ -1,6 +1,6 @@
 # Longform Guard 第一階段產品規格
 
-狀態：待使用者最終確認  
+狀態：使用者已確認
 規格日期：2026-07-31  
 內部代號：FocusGuard  
 預定 repository：`tengyuchen07-alt/focusguard-ios`（私人）
@@ -350,4 +350,3 @@ P0 與 P1 必須清零才可擴大測試或公開送審。
 3. TestFlight 可安裝於使用者的 iOS 26 iPhone。
 4. 個人 TestFlight 七日驗收通過且無 P0／P1。
 5. 實際行為、診斷格式與使用者文件一致。
-

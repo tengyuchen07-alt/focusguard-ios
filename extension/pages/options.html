@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Longform Guard Settings</title>
+  <link rel="stylesheet" href="../styles/ui.css">
+</head>
+<body class="options">
+  <main>
+    <header class="brand">
+      <img src="../images/icon.svg" alt="" width="56" height="56">
+      <h1 data-copy="title">Longform Guard Settings</h1>
+    </header>
+    <p class="warning" data-role="reset-notice" role="status" hidden>
+      <span data-copy="reset">Settings were safely reset because local data could not be read.</span>
+      <code data-role="reset-code"></code>
+    </p>
+    <section class="card">
+      <h2 data-copy="setup">Setup check</h2>
+      <ol class="setup-steps">
+        <li data-copy="enable">Enable Longform Guard in Settings &gt; Safari &gt; Extensions.</li>
+        <li><button type="button" data-action="grant" data-copy="grant">Grant YouTube access</button></li>
+        <li>
+          <fieldset>
+            <legend data-copy="private">Allow protection in Private Browsing?</legend>
+            <label><input type="radio" name="private-browsing" value="yes"> <span data-copy="privateYes">Yes</span></label>
+            <label><input type="radio" name="private-browsing" value="no"> <span data-copy="privateNo">No</span></label>
+          </fieldset>
+        </li>
+        <li><button type="button" data-action="test" data-copy="test">Open Shorts interception test</button></li>
+        <li><button type="button" data-action="complete" data-copy="complete">I saw the intercept page; complete setup</button></li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-copy="stats">Last 7 days</h2>
+      <div class="table-heading"><span></span><span data-copy="hidden">Hidden</span><span data-copy="intercepted">URL interceptions</span></div>
+      <ol class="week-stats" data-role="week-stats"></ol>
+      <button type="button" class="danger" data-action="clear" data-copy="clear">Clear all statistics</button>
+    </section>
+    <section class="card">
+      <h2 data-copy="diagnosticsTitle">Diagnostics</h2>
+      <button type="button" data-action="diagnostics" data-copy="diagnostics">Export diagnostic JSON</button>
+    </section>
+    <section class="card">
+      <label for="language" data-copy="language">Interface language</label>
+      <select id="language">
+        <option value="system">System</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="en">English</option>
+      </select>
+      <p>Version <span data-role="version"></span></p>
+    </section>
+  </main>
+  <script src="../src/shared/namespace.js"></script>
+  <script src="../src/core/state-store.js"></script>
+  <script src="../src/adapters/browser-adapter.js"></script>
+  <script src="../src/ui/messages.js"></script>
+  <script src="../src/ui/options-view.js"></script>
+  <script src="../src/ui/options.js"></script>
+</body>
+</html>

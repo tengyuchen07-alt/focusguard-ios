@@ -1,0 +1,4 @@
+.chrome-test-*/
+.chrome-test-profile/
+*.zip
+dist/

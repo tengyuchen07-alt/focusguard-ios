@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Longform Guard">
+  <rect width="512" height="512" rx="112" fill="#1f6b43"/>
+  <path d="M256 86 402 142v108c0 92-56 150-146 180-90-30-146-88-146-180V142l146-56Z" fill="#f4f7f5"/>
+  <path d="M190 190h132v30H190zm0 58h132v30H190zm0 58h88v30h-88z" fill="#1f6b43"/>
+</svg>

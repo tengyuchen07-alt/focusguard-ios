@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Longform Guard</title>
+  <link rel="stylesheet" href="../styles/ui.css">
+</head>
+<body class="popup">
+  <main>
+    <header class="brand">
+      <img src="../images/icon.svg" alt="" width="40" height="40">
+      <h1>Longform Guard</h1>
+    </header>
+    <p class="status" data-role="status" role="status"></p>
+    <section class="stats" data-copy-aria="today" aria-label="Today">
+      <div><strong data-role="hidden-count">0</strong><span data-copy="hidden">Shorts hidden</span></div>
+      <div><strong data-role="intercept-count">0</strong><span data-copy="intercepted">URLs blocked</span></div>
+    </section>
+    <fieldset>
+      <legend data-copy="pause">Pause protection</legend>
+      <div class="button-row">
+        <button type="button" data-pause-minutes="5" data-copy="fiveMinutes">5 min</button>
+        <button type="button" data-pause-minutes="15" data-copy="fifteenMinutes">15 min</button>
+        <button type="button" data-pause-minutes="30" data-copy="thirtyMinutes">30 min</button>
+      </div>
+    </fieldset>
+    <button class="primary" type="button" data-action="resume" data-copy="resume" hidden>Resume now</button>
+    <button class="link-button" type="button" data-action="options" data-copy="settings">Settings</button>
+  </main>
+  <script src="../src/shared/namespace.js"></script>
+  <script src="../src/core/state-store.js"></script>
+  <script src="../src/adapters/browser-adapter.js"></script>
+  <script src="../src/ui/messages.js"></script>
+  <script src="../src/ui/popup-view.js"></script>
+  <script src="../src/ui/popup.js"></script>
+</body>
+</html>
